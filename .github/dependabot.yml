@@ -26,9 +26,3 @@ updates:
         applies-to: security-updates
         patterns:
           - "*"
-
-  # Base images (nginx, node): version updates so newer nginx/alpine tags get a PR
-  - package-ecosystem: "docker"
-    directory: "/"
-    schedule:
-      interval: "weekly"
